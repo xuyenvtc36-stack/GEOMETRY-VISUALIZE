@@ -1,0 +1,6 @@
+{
+  "name": "AI Geometry Engine",
+  "description": "An interactive geometric drawing tool and AI-powered step-by-step solver.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

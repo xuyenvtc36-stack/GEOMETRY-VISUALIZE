@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Georgia", Cambria, "Times New Roman", Times, serif;
+  --color-brand-orange: #ff4e00;
+  --color-artistic-bg: #0c0c0c;
+  --color-artistic-panel: #111111;
+  --color-artistic-card: #161616;
+  --color-artistic-border: #333333;
+}
+
+body {
+  background-color: var(--color-artistic-bg);
+  color: #f2f2f2;
+}
